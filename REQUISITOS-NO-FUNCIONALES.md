@@ -2148,7 +2148,7 @@ href="file:///C:/Users/Lenovo/AppData/Local/Temp/msohtmlclip1/01/clip_colorschem
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -2205,7 +2205,7 @@ href="file:///C:/Users/Lenovo/AppData/Local/Temp/msohtmlclip1/01/clip_colorschem
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
 <style>
  /* Style Definitions */
@@ -2248,7 +2248,7 @@ table.TableGrid
 	mso-hansi-theme-font:minor-latin;
 	mso-bidi-font-family:"Times New Roman";
 	mso-bidi-theme-font:minor-bidi;}
-</style>
+
 <![endif]-->
 </head>
 
@@ -2256,20 +2256,6 @@ table.TableGrid
 <!--StartFragment-->
 
 
-
-RNF-03 | Entorno de explotación
--- | --
-Objetivos asociados | -
-Requisitos asociados | -
-Descripción | El sistema deberá funcionar   en un entorno para los sistemas.
-Comentarios | Ninguno
-
-
-
-<!--EndFragment-->
-</body>
-
-</html>
 
 
 RNF-02 | Copia de seguridad
@@ -2285,3 +2271,17 @@ Comentarios | Ninguno
 </body>
 
 </html>
+
+RNF-03 | Entorno de explotación
+-- | --
+Objetivos asociados | -
+Requisitos asociados | -
+Descripción | El sistema deberá funcionar   en un entorno para los sistemas.
+Comentarios | Ninguno
+
+
+
+<!--EndFragment-->
+</body>
+
+<

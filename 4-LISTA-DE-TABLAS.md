@@ -1,1 +1,1 @@
-LT
+Tabla 1 Participantes del proyecto

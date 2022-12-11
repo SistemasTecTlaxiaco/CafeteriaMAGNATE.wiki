@@ -761,6 +761,10 @@ Comentarios | Ninguno
 </body>
 
 </html>
+
+Tabla 2 Objetivo del Sistema 01
+
+
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -1520,6 +1524,9 @@ Comentarios | Ninguno
 </body>
 
 </html>
+
+Tabla 3 Objetivo del Sistema 02
+
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -2279,6 +2286,12 @@ Comentarios | Ninguno
 </body>
 
 </html>
+
+Tabla 4 Objetivo del Sistema 03
+
+
+
+
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -3779,6 +3792,7 @@ Comentarios | Ninguno |  
 
 </html>
 
+Tabla 5 Objetivo del Sistema 04
 
 <!--
  /* Font Definitions */
@@ -3900,3 +3914,6 @@ Comentarios | Ninguno
 </body>
 
 </html>
+
+
+Tabla 6 Objetivo del Sistema 05

@@ -20,3 +20,33 @@ Tabla 10 Requisito de almacenamiento de Información 04
 
 Tabla 11 Requisito de almacenamiento de Información 05
 
+Tabla 12 Requisito Funcional 01
+
+Tabla 13 Requisito Funcional 02
+
+Tabla 14 Requisito Funcional 03
+
+Tabla 15 Requisito Funcional 04
+
+Tabla 16 Requisito Funcional 05
+
+Tabla 17 Requisito Funcional 06
+
+Tabla 18 Requisito Funcional 07
+
+Tabla 19 Requisito Funcional 08
+
+Tabla 20 Requisito Funcional 09
+
+Tabla 21 Requisito Funcional 10
+
+Tabla 22 Requisito Funcional 11
+
+Tabla 23 Requisito Funcional 12
+
+Tabla 24 Requisito Funcional 13
+
+Tabla 25 Requisito Funcional 14
+
+Tabla 26 Requisito Funcional 15
+

@@ -54,3 +54,9 @@ Tabla 27 Definición del Actor Empleado
 
 Tabla 28 Definición del Actor Socio
 
+Tabla 29 Requisito no funcional 01
+
+Tabla 30 Requisito no funcional 02
+
+Tabla 31 Requisito no funcional 03
+

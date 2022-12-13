@@ -50,3 +50,7 @@ Tabla 25 Requisito Funcional 14
 
 Tabla 26 Requisito Funcional 15
 
+Tabla 27 Definición del Actor Empleado
+
+Tabla 28 Definición del Actor Socio
+

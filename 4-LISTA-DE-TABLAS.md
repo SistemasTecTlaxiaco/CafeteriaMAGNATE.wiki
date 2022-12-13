@@ -60,3 +60,4 @@ Tabla 30 Requisito no funcional 02
 
 Tabla 31 Requisito no funcional 03
 
+Tabla 32 Matriz de Rastreabilidad
